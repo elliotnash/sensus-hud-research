@@ -1,5 +1,9 @@
 # sensus-hud-research
 
+> [!NOTE]
+> **This is LLM-generated and essentially a context dump of my Claude sessions.** 
+> Take everything here with a grain of salt and verify before relying on it.
+
 Reverse-engineering notes — and a working demo tile — for how the **Volvo SPA "Sensus" IHU 3.2**
 (the Mitsubishi VICTORIA4 head unit in e.g. a 2019 XC60) draws **turn-by-turn navigation on the
 windshield Head-Up Display (HUD)**, and how to drive that HUD from your own code instead of the

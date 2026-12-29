@@ -1,5 +1,9 @@
 # Source notes — the raw RE record
 
+> [!NOTE]
+> **These are LLM-generated — a near-verbatim context dump of my Claude sessions.** They are the
+> rawest material in the repo: working notes, not verified findings. Take them with a grain of salt.
+
 These are the **primary-source reverse-engineering notes** the top-level [`docs/`](../) synthesize.
 They are kept deliberately raw: dense, chronological, and written as working notes, with exact
 virtual addresses, field offsets, function names and on-car run logs. When a doc in [`../`](../)
